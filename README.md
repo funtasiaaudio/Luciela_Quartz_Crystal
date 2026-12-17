@@ -1,0 +1,1 @@
+# Luciela_Quartz_Crystal
